@@ -114,7 +114,7 @@ export function OurJourneySection() {
                   {isUpcoming && (
                     <div className="mt-6">
                       <Link to="/register" className="pop-btn bg-ink text-xs text-cream sm:text-sm">
-                        <span>Register Now</span>
+                        <span>Event ended</span>
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </Link>
                     </div>

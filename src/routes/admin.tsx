@@ -46,9 +46,14 @@ function AdminRoutePage() {
   }, []);
 
   useEffect(() => {
-    return subscribeToAdminSignOut(() => {
+    try {
+      return subscribeToAdminSignOut(() => {
+        setPhase("gate");
+      });
+    } catch {
       setPhase("gate");
-    });
+      return undefined;
+    }
   }, []);
 
   if (phase === "loading") {

@@ -86,14 +86,13 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* 5. Balanced Primary & Secondary CTAs (Single-line "Register Now" on mobile) */}
+          {/* 5. Balanced Primary & Secondary CTAs */}
           <div className="mx-auto mt-10 flex w-full max-w-[290px] flex-col items-stretch justify-center gap-3.5 sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
             <Link
               to="/register"
               className="pop-btn w-full justify-center whitespace-nowrap bg-cream px-5 py-3.5 text-sm text-ink sm:w-auto sm:px-6 sm:text-base"
             >
-              <span className="sm:hidden">Register Now</span>
-              <span className="hidden sm:inline">Register for the Event Now</span>
+              <span>Event ended</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </Link>
             <a

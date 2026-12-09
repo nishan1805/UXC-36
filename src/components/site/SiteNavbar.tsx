@@ -6,15 +6,18 @@ import { EVENT_CONFIG } from "@/lib/event-config";
 interface SiteNavbarProps {
   /** True when rendered on the homepage so anchor links scroll directly */
   isHomePage?: boolean;
-  /** Optional override for the primary CTA href/label (e.g. scrolling to form on /register) */
+  /** Optional override for the primary CTA href/label */
   ctaHref?: string;
   ctaLabel?: string;
+  /** Compact label for the header button and mobile menu */
+  ctaShortLabel?: string;
 }
 
 export function SiteNavbar({
   isHomePage = false,
   ctaHref,
   ctaLabel = "Register for the Event",
+  ctaShortLabel = "Register Now",
 }: SiteNavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -99,7 +102,7 @@ export function SiteNavbar({
                 href={ctaHref}
                 className="pop-btn whitespace-nowrap bg-cream px-3 py-2 text-[11px] leading-none text-ink sm:px-4 sm:py-2.5 sm:text-xs"
               >
-                <span className="sm:hidden">Register Now</span>
+                <span className="sm:hidden">{ctaShortLabel}</span>
                 <span className="hidden sm:inline">{ctaLabel}</span>
               </a>
             ) : (
@@ -107,7 +110,7 @@ export function SiteNavbar({
                 to="/register"
                 className="pop-btn whitespace-nowrap bg-cream px-3 py-2 text-[11px] leading-none text-ink sm:px-4 sm:py-2.5 sm:text-xs"
               >
-                <span className="sm:hidden">Register Now</span>
+                <span className="sm:hidden">{ctaShortLabel}</span>
                 <span className="hidden sm:inline">{ctaLabel}</span>
               </Link>
             )}
@@ -189,7 +192,7 @@ export function SiteNavbar({
                   onClick={() => setMobileMenuOpen(false)}
                   className="pop-btn w-full justify-center whitespace-nowrap bg-primary py-3.5 text-sm text-ink"
                 >
-                  Register Now
+                  {ctaShortLabel}
                 </a>
               ) : (
                 <Link
@@ -197,7 +200,7 @@ export function SiteNavbar({
                   onClick={() => setMobileMenuOpen(false)}
                   className="pop-btn w-full justify-center whitespace-nowrap bg-primary py-3.5 text-sm text-ink"
                 >
-                  Register Now
+                  {ctaShortLabel}
                 </Link>
               )}
             </div>

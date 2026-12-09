@@ -3,7 +3,7 @@ import { ArrowRight, Heart } from "lucide-react";
 import { EVENT_CONFIG } from "@/lib/event-config";
 
 export function SiteFooter({
-  isHomePage: _isHomePage = false,
+  isHomePage = false,
   showRegistrationCta = true,
 }: {
   isHomePage?: boolean;
@@ -39,7 +39,9 @@ export function SiteFooter({
                 to="/register"
                 className="pop-btn bg-primary text-xs text-ink shadow-[4px_4px_0_var(--cream)] sm:text-sm"
               >
-                <span>Register for {EVENT_CONFIG.upcomingEvent.name}</span>
+                <span>
+                  {isHomePage ? "Event ended" : `Register for ${EVENT_CONFIG.upcomingEvent.name}`}
+                </span>
                 <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
               </Link>
             </div>
