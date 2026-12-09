@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
 function HomePage() {
   return (
     <div className="min-h-screen overflow-x-clip">
-      <SiteNavbar isHomePage />
+      <SiteNavbar isHomePage ctaLabel="Event ended" ctaShortLabel="Event ended" />
       <main>
         <HeroSection />
         <AboutAndStatsSection />

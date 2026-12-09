@@ -45,7 +45,7 @@ export function UpcomingEventSection() {
 
               <div className="mt-8">
                 <Link to="/register" className="pop-btn bg-primary text-sm text-ink sm:text-base">
-                  <span>Register Now</span>
+                  <span>Event ended</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
